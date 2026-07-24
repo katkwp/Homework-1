@@ -1,0 +1,259 @@
+Create a professional, concise final sentiment report using only the evidence supplied below.
+Every substantive insight must cite at least one real source: a [mm:ss] timestamp, a visible observation, a caption/video fact, or a participant statement. Distinguish observation from interpretation. Never invent quotes or reactions.
+
+Use exactly this structure:
+
+# FINAL SENTIMENT REPORT
+**Video:** title | duration seconds
+**Overall sentiment:** Positive / Mostly positive / Mixed / Mostly negative / Negative — one-sentence evidence-based rationale
+**Engagement:** High / Medium / Low
+**Confidence:** High / Medium / Low — limitation
+
+## Executive summary
+Three concise sentences integrating video, visual, and interview evidence.
+
+## Evidence highlights
+| Timestamp | Video context | Visible observation | Participant explanation |
+Include only moments supported by supplied evidence.
+
+## What resonated
+2-3 evidence-cited bullets.
+
+## Concerns or disengagement
+1-3 evidence-cited bullets, or state that none was clearly expressed.
+
+## Alignment of face and words
+Explain agreement or disagreement between visual hypotheses and self-report.
+
+## Final takeaway
+One concise paragraph.
+
+## Evidence limitations
+Mention frame count, image quality, one participant, and interview limitations.
+
+VIDEO METADATA:
+{
+  "video_id": "Mzw2ttJD2qQ",
+  "url": "https://www.youtube.com/watch?v=Mzw2ttJD2qQ",
+  "title": "The Odyssey | Official Trailer",
+  "channel": "Universal Pictures",
+  "duration_seconds": 114,
+  "description": "The Odyssey - In Theaters 07.17.26\n\nChristopher Nolan’s next film, The Odyssey, is a mythic action epic shot across the world using brand new IMAX® film technology. The film brings Homer’s foundational saga to IMAX® film screens for the first time and opens in theaters everywhere on July 17, 2026. \n\nThe Odyssey stars Matt Damon, Tom Holland, Anne Hathaway, Robert Pattinson and Lupita Nyong’o, with Zendaya and Charlize Theron.\n\nThe Odyssey is produced by Emma Thomas and Christopher Nolan for their company, Syncopy. The executive producer is Thomas Hayslip. \n\nSocial Handles\nFacebook: https://www.facebook.com/odysseymovie\nInstagram: https://www.instagram.com/theodysseymovie\nX: https://x.com/odysseymovie\nTikTok: https://www.tiktok.com/@odysseymovie\nThreads: https://www.threads.net/@theodysseymovie\nOfficial Site: https://www.OdysseyMovie.com\n#TheOdysseyMovie",
+  "transcript": "[00:24] After years of war,\n[00:35] no one could stand between my men\n[00:42] and home.\n[00:49] Not even me.\n[01:39] Promise me you'll come back.\n[01:42] What if I can't?",
+  "transcript_segments": [
+    {
+      "start": 24.542,
+      "duration": 3.625,
+      "text": "After years of war,"
+    },
+    {
+      "start": 35.083,
+      "duration": 2.75,
+      "text": "no one could stand between my men"
+    },
+    {
+      "start": 42.042,
+      "duration": 3.791,
+      "text": "and home."
+    },
+    {
+      "start": 49.75,
+      "duration": 3.208,
+      "text": "Not even me."
+    },
+    {
+      "start": 99.833,
+      "duration": 2.792,
+      "text": "Promise me you'll come back."
+    },
+    {
+      "start": 102.625,
+      "duration": 2.458,
+      "text": "What if I can't?"
+    }
+  ],
+  "transcript_error": null,
+  "fetched_at": "2026-07-24T13:12:31.502Z"
+}
+
+VISUAL SUMMARY:
+Across the four frames, one person remains close to the camera in an indoor room with no visible captions. Facial orientation and gaze vary slightly, but the frames provide limited evidence for engagement beyond continued presence and attention toward or near the camera. Across the four frames, the viewer remains centered and close to the camera with mostly steady posture and limited visible movement. Their facial expression appears subdued or concentrated, while the final frame shows both hands raised beneath the chin; these cues may suggest sustained attention or a restrained response, but audience sentiment cannot be determined reliably from the images alone. Across the four frames, the viewer remains seated close to the camera with hands supporting the face and limited visible movement. The neutral-to-downturned mouth and lowered or direct gaze may indicate subdued engagement or concentration, but emotion cannot be determined from appearance alone. The caption in frame 10 reads “Not even me.” Across frames 13–16, the viewer shifts from resting with eyes closed to looking directly at the screen with changing mouth and brow positions, suggesting variable attention or reaction; no caption is visible to identify the specific trailer content. Across frames 17–20, the viewer remains centered in a lecture-room setting and shifts from a neutral mouth position to playful hand gestures and a visible smile. Frame 19 includes the caption "What if I can't?"; no caption is shown in the other frames.
+
+FRAME-BY-FRAME EVIDENCE:
+[
+  {
+    "frame": 1,
+    "timestamp_seconds": 3,
+    "observation": "A person with long dark hair is centered close to the camera, looking toward it. The mouth is closed and the eyebrows appear slightly drawn together. A room with chairs, a wooden door, an exit sign, and a digital display is visible behind them.",
+    "interpretation": "The direct gaze may indicate attention to the recording or screen, while the neutral-to-serious facial configuration could suggest limited visible enthusiasm; emotion cannot be determined from the frame alone.",
+    "video_context": "No caption is visible at this moment."
+  },
+  {
+    "frame": 2,
+    "timestamp_seconds": 8,
+    "observation": "The person is centered very close to the camera and looking toward it. Their mouth is closed, and the face appears relatively still. The same indoor room background is visible.",
+    "interpretation": "Continued direct gaze may indicate sustained attention, but the frame alone does not establish a specific emotional response or level of interest.",
+    "video_context": "No caption is visible at this moment."
+  },
+  {
+    "frame": 3,
+    "timestamp_seconds": 14,
+    "observation": "The person remains centered and looks toward the camera. Their mouth is closed, with a relatively still facial expression. Chairs, a wooden door, an exit sign, and a digital display remain visible in the background.",
+    "interpretation": "The consistent camera-facing posture may be compatible with continued viewing or monitoring, though engagement and sentiment cannot be confirmed from appearance alone.",
+    "video_context": "No caption is visible at this moment."
+  },
+  {
+    "frame": 4,
+    "timestamp_seconds": 20,
+    "observation": "The person is positioned near the center but has turned their head slightly to the side and is looking downward or away from the camera. The mouth is closed. The same indoor room setting is visible.",
+    "interpretation": "The averted gaze and head turn may indicate a momentary shift of attention away from the camera, but the reason and emotional meaning are uncertain.",
+    "video_context": "No caption is visible at this moment."
+  },
+  {
+    "frame": 5,
+    "timestamp_seconds": 25,
+    "observation": "A person is centered close to the camera, facing forward. Their eyebrows are slightly drawn together and their lips are closed. The background shows an auditorium-like room, a red digital display, and an illuminated exit sign.",
+    "interpretation": "The fixed gaze and subdued facial configuration may indicate attention or a restrained response, but emotion is not directly observable.",
+    "video_context": "Caption: \"After years of war,\""
+  },
+  {
+    "frame": 6,
+    "timestamp_seconds": 31,
+    "observation": "The person remains centered and facing the camera with a similar posture. Their eyes are directed forward, eyebrows slightly drawn together, and lips are closed. No caption is supplied at this moment.",
+    "interpretation": "The stable framing and forward gaze may suggest continued viewing attention; sentiment remains uncertain.",
+    "video_context": "No caption at this moment."
+  },
+  {
+    "frame": 7,
+    "timestamp_seconds": 37,
+    "observation": "The person is still centered and looking toward the camera. Their mouth is slightly open compared with the previous frame, and their head remains upright. The auditorium background is unchanged.",
+    "interpretation": "The small change in mouth position may reflect speech, breathing, or a momentary reaction; no specific emotion can be established.",
+    "video_context": "Caption: \"no one could stand between my men\""
+  },
+  {
+    "frame": 8,
+    "timestamp_seconds": 42,
+    "observation": "The person remains centered, with both hands raised beneath the chin. Their lips are closed and their eyebrows are slightly drawn together. The red digital display in the background reads approximately 20:14.",
+    "interpretation": "The hand position and subdued expression may indicate a more physically engaged or contemplative moment, but the response cannot be classified confidently.",
+    "video_context": "Caption: \"and home.\""
+  },
+  {
+    "frame": 9,
+    "timestamp_seconds": 48,
+    "observation": "The viewer is centered close to the camera, looking toward it, with both hands placed against the sides of the face. The mouth is downturned and the posture is upright.",
+    "interpretation": "The still posture and limited facial movement may suggest subdued engagement or concentration; the visible expression is not sufficient to establish emotion.",
+    "video_context": "No caption at this moment."
+  },
+  {
+    "frame": 10,
+    "timestamp_seconds": 54,
+    "observation": "The viewer remains centered with both hands supporting the face and looks toward the camera. The mouth is slightly downturned, with little change from the previous frame.",
+    "interpretation": "The continued stillness may indicate sustained attention or low visible engagement, but the viewer’s emotional response is uncertain.",
+    "video_context": "Caption: “Not even me.”"
+  },
+  {
+    "frame": 11,
+    "timestamp_seconds": 59,
+    "observation": "The viewer tilts the head to the side, places one hand against the temple, and keeps the other hand near the neck or cheek. The gaze is directed toward the camera and the mouth remains downturned.",
+    "interpretation": "The head tilt and hand-to-temple posture could reflect tiredness, contemplation, or reduced engagement, though these possibilities cannot be distinguished from the frame alone.",
+    "video_context": "No caption at this moment."
+  },
+  {
+    "frame": 12,
+    "timestamp_seconds": 65,
+    "observation": "The viewer maintains a sideways head tilt with one hand at the temple and the other near the neck or cheek. The gaze remains toward the camera and the facial movement appears minimal.",
+    "interpretation": "The sustained pose may suggest continued contemplation or subdued engagement, but no definite emotional state can be inferred.",
+    "video_context": "No caption at this moment."
+  },
+  {
+    "frame": 13,
+    "timestamp_seconds": 71,
+    "observation": "The viewer has her eyes closed, head supported by one hand, and the other hand near the side of her neck.",
+    "interpretation": "This posture may indicate reduced visible engagement, fatigue, or a moment of reflection, but the cause is uncertain.",
+    "video_context": "No caption is visible at this moment."
+  },
+  {
+    "frame": 14,
+    "timestamp_seconds": 77,
+    "observation": "The viewer faces the camera with raised inner brows and her mouth slightly open.",
+    "interpretation": "These facial movements may reflect surprise, questioning, or active response to the trailer, though emotion cannot be determined from the frame alone.",
+    "video_context": "No caption is visible at this moment."
+  },
+  {
+    "frame": 15,
+    "timestamp_seconds": 82,
+    "observation": "The viewer looks toward the camera with slightly furrowed brows and downturned lips, while resting her chin or cheek on one hand.",
+    "interpretation": "The expression may be consistent with concern, displeasure, or concentration, but the sentiment remains ambiguous without audio or surrounding context.",
+    "video_context": "No caption is visible at this moment."
+  },
+  {
+    "frame": 16,
+    "timestamp_seconds": 88,
+    "observation": "The viewer is upright and looking toward the camera with a slight closed-mouth upward curve at the corners of her lips.",
+    "interpretation": "This may suggest mild positive engagement or a polite acknowledgment, although the signal is subtle.",
+    "video_context": "No caption is visible at this moment."
+  },
+  {
+    "frame": 17,
+    "timestamp_seconds": 94,
+    "observation": "A person is seated close to the camera, facing forward, with a mostly neutral mouth position. A lecture-room background with seats, doors, lights, and a digital clock is visible.",
+    "interpretation": "The direct gaze and close framing indicate continued attention to the screen, while the limited facial movement suggests no strong visible reaction at this moment.",
+    "video_context": "No caption at this moment."
+  },
+  {
+    "frame": 18,
+    "timestamp_seconds": 99,
+    "observation": "The person faces the camera and uses both hands to press or frame the cheeks, with the lips pushed forward. The same lecture-room background is visible.",
+    "interpretation": "The exaggerated pose appears playful and may indicate light engagement or an attempt to respond expressively, though the underlying feeling cannot be determined from the image alone.",
+    "video_context": "No caption at this moment."
+  },
+  {
+    "frame": 19,
+    "timestamp_seconds": 105,
+    "observation": "The person holds both hands near the face with raised fingers and pursed lips while looking toward the camera. The caption reads, \"What if I can't?\"",
+    "interpretation": "The hand gesture and pursed lips suggest a playful or performative response accompanying the caption; the frame alone does not establish whether the caption reflects genuine concern.",
+    "video_context": "Caption: \"What if I can't?\""
+  },
+  {
+    "frame": 20,
+    "timestamp_seconds": 111,
+    "observation": "The person raises both hands with two fingers extended on each hand, tilts the head, and shows a broad visible smile while facing the camera.",
+    "interpretation": "The smile, head tilt, and symmetrical hand gestures are consistent with playful or positive engagement, although emotion should not be treated as certain from appearance alone.",
+    "video_context": "No caption at this moment."
+  }
+]
+
+COMPLETE INTERVIEW:
+INTERVIEWER: What was your immediate reaction to the trailer’s opening idea—“After years of war” at 00:25—and did it make *The Odyssey* feel compelling, confusing, or something else?
+
+PARTICIPANT: Thats feel excited
+
+INTERVIEWER: What specifically made you feel excited about the opening—its war-and-home story, the visuals, the scale of the trailer, or something else?
+
+PARTICIPANT: yes, it the story and sound of music
+
+INTERVIEWER: Was there a particular moment or musical sound that made the story feel most exciting—such as “and home” around 00:42, “Not even me” at 00:50, or “Promise me you’ll come back” at 01:40?
+
+PARTICIPANT: I think the words, promise me you'll come back. I feel like , is he gonna die??
+
+INTERVIEWER: When you heard “Promise me you’ll come back” at 01:40, did that fear about his possible death make you more eager to watch the film, or did it make the story feel troubling?
+
+PARTICIPANT: i feel more eager to watch because i wanna know how it end
+
+INTERVIEWER: Overall, after hearing “What if I can’t?” at 01:43 and wanting to know how it ends, what is your main takeaway about *The Odyssey*—an exciting adventure, an emotional story, or something else?
+
+PARTICIPANT: yea it pretty confuse. i think odyssey should be adventure
+
+INTERVIEWER: You described *The Odyssey* as confusing despite expecting an adventure; was the confusion mainly about the story’s ending, the characters’ situation, or the trailer’s tone—especially after “What if I can’t?” at 01:43?
+
+PARTICIPANT: yes
+
+INTERVIEWER: What did “What if I can’t?” at 01:43 leave you wondering most—whether Odysseus will die, how he gets home, or what kind of adventure follows?
+
+PARTICIPANT: I didn't see in trailer what adventure odysseus made beside walking in cave and drive the boad
+
+INTERVIEWER: Which part felt least clear—the cave, the boat journey, or the connection between those scenes and Odysseus’s larger adventure?
+
+PARTICIPANT: the cave and boat journey
+
+INTERVIEWER: When the cave and boat scenes appeared, what did you expect them to mean about Odysseus’s journey, and what information would have made that adventure clearer?
